@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+    <title>观鸭指南</title>
+    <topicref href="wild-ducks.dita">
+        <topicref href="wild-duck-species.dita"/>
+        <topicref href="watching-wild-ducks.dita"/>
+    </topicref>
+    <topicref href="domestic-ducks.dita">
+        <topicref href="duckling-growth.dita"/>
+        <topicref href="feeding-ducklings.dita"/>
+    </topicref>
+    <topicref href="duck-database.dita">
+        <topicref href="writing-about-ducks.dita"/>
+        <topicref href="tNav.dita"/>
+    </topicref>
+</map>
