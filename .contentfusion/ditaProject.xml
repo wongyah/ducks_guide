@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<project xmlns="https://www.dita-ot.org/project">
+    <context id="cqHZzoBGhyAqfzz" name="观鸭指南">
+        <input href="../ducks.ditamap"/>
+    </context>
+</project>
