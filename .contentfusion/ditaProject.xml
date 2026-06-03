@@ -3,4 +3,14 @@
     <context id="cqHZzoBGhyAqfzz" name="观鸭指南">
         <input href="../ducks.ditamap"/>
     </context>
+    <publication id="webhelp" transtype="webhelp-responsive"/>
+    <deliverable id="d-观鸭指南-1780475195523" name="观鸭指南">
+        <?description {"content":"LearningDITA中的样本手册"}?>
+        <context idref="cqHZzoBGhyAqfzz"/>
+        <output href="webhelp-output"/>
+        <publication idref="webhelp">
+            <param href="cf://templates/Oxygen" name="webhelp.publishing.template"/>
+            <param name="editlink.enable.edit.in.content.fusion.workspace" value="false"/>
+        </publication>
+    </deliverable>
 </project>
