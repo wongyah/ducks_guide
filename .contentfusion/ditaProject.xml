@@ -10,7 +10,7 @@
         <context idref="cqHZzoBGhyAqfzz"/>
         <output href="webhelp-output"/>
         <publication idref="webhelp">
-            <param href="cf://templates/Aluminum" name="webhelp.publishing.template"/>
+            <param href="cf://templates/Argon" name="webhelp.publishing.template"/>
             <param name="editlink.enable.edit.in.content.fusion.workspace" value="false"/>
         </publication>
     </deliverable>
